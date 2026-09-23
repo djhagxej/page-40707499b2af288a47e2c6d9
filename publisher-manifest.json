@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "126c7959abe12eff06a00d04",
+  "owner": "djhagxej",
+  "repo": "page-40707499b2af288a47e2c6d9",
+  "title": "八方云",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "40707499b2af288a47e2c6d9",
+      "a": "八方云",
+      "b": "稳定全球clash加速器",
+      "entity": "八方云",
+      "brand": "八方云",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "62364b7ae10ed8bc0f14b97f9939ebabee36daae40e2d71e9668cb9ef083c767",
+      "content": {
+        "primary_entity": "八方云",
+        "keyword1": "八方云",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选择对应客户端，Windows、macOS、Android、iOS 与路由器各有适配版本。",
+          "AI_CLIENTS_TITLE": "设备客户端选择",
+          "AI_CLOSING_TEXT": "选好设备与套餐，导入订阅即可开始使用。",
+          "AI_CLOSING_TITLE": "开始使用八方云",
+          "AI_DESCRIPTION": "，以 Clash 订阅为核心，覆盖 Windows、macOS、Android、iOS 及路由器等常见设备。提供基础版、旗舰版、团队版三档套餐，从 100GB 到 1000GB 流量、3 台到 20 台设备同时在线，可按月或按年灵活订阅。节点覆盖多个地区，旗舰版配备 IPLC 专线用于游戏加速，团队版提供高带宽 VIP 节点，方便不同使用场景对比选择。",
+          "AI_FEATURES_INTRO": "从套餐流量、设备数量到订阅周期，帮助快速判断适合自己的方案。",
+          "AI_FEATURES_TITLE": "套餐与使用特点",
+          "AI_FEATURE_TEXT_1": "基础版 100GB/月、3 台设备，旗舰版 300GB/月、5 台设备，团队版 1000GB/月、20 台设备。",
+          "AI_FEATURE_TITLE_1": "流量与设备分档",
+          "AI_FEATURE_TEXT_2": "三档均可月付或年付，年付如基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年，按使用周期选择。",
+          "AI_FEATURE_TITLE_2": "订阅周期灵活",
+          "AI_FEATURE_TEXT_3": "旗舰版提供 IPLC 专线游戏加速与优先工单支持，团队版支持企业定制路由和专属客户经理。",
+          "AI_FEATURE_TITLE_3": "场景化节点配置",
+          "AI_GUIDE_INTRO": "三步完成从选套餐到客户端订阅配置。",
+          "AI_GUIDE_TITLE": "订阅配置步骤",
+          "AI_HERO_INTRO": "八方云提供 Clash 订阅形式的网络加速服务，可按月或按年订阅基础版、旗舰版、团队版。不同套餐在流量额度、设备数量与节点类型上有所区别，选择后导入订阅即可在常用设备上使用。",
+          "AI_HERO_SUBTITLE": "多设备 Clash 订阅加速服务",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖 3 至 20 台设备",
+          "AI_HIGHLIGHT_2": "100GB 起月流量按需选择",
+          "AI_HIGHLIGHT_3": "年付方案降低长期使用成本",
+          "AI_PLANS_INTRO": "基础版适合轻度单人多设备，旗舰版兼顾流媒体与游戏加速，团队版面向多人与高带宽需求。",
+          "AI_PLANS_TITLE": "套餐对比与选择",
+          "AI_STEP_TEXT_1": "根据每月流量与同时在线设备数，在基础版、旗舰版、团队版中选定一档。",
+          "AI_STEP_TITLE_1": "选择服务套餐",
+          "AI_STEP_TEXT_2": "确认设备系统与客户端适配情况，查看节点类型和订阅周期是否符合需求。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_3": "依照所选客户端文档导入订阅地址，完成节点加载后即可开始使用。",
+          "AI_STEP_TITLE_3": "配置客户端订阅",
+          "AI_VISUAL_TITLE": "八方云 Clash 订阅加速",
+          "AI_FAQ_ANSWER_1": "基础版 15 元每月，旗舰版 35 元每月，团队版 85 元每月。按年付分别约 150 元、350 元和 850 元每年，可根据流量和同时在线设备数需要选择。",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台设备，旗舰版支持 5 台，团队版支持 20 台同时在线。若设备较多，建议选择设备上限更高的套餐，以便手机、电脑与平板共同使用。",
+          "AI_FAQ_ANSWER_3": "旗舰版提供 IPLC 专线并对游戏加速优化，团队版提供 VIP 专属高带宽节点；基础版为普通线路节点池。对延迟和带宽有更高要求时，可优先考虑旗舰版或团队版。",
+          "AI_FAQ_ANSWER_4": "可以。客户端兼容情况随版本变化，建议根据设备系统选择常见客户端，并参照对应客户端的订阅导入文档完成配置，通常只需复制订阅地址后一键更新。",
+          "AI_FAQ_ANSWER_5": "按年付比按月付更划算，例如基础版年付 150 元、旗舰版年付 350 元、团队版年付 850 元。若长期使用，年付方案可减少续费次数并降低月均成本。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "八方云套餐价格分别是多少？",
+          "AI_FAQ_QUESTION_2": "每个套餐支持几台设备同时在线？",
+          "AI_FAQ_QUESTION_3": "流媒体和游戏加速该选哪个套餐？",
+          "AI_FAQ_QUESTION_4": "手机和电脑可以共用同一个八方云订阅吗？",
+          "AI_FAQ_QUESTION_5": "按年付和按月付哪个更划算？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "sourenti.cn",
+    "host": "sourenti.cn"
+  },
+  "file_hashes": {
+    "index.html": "81c280bfddac052968ea5affadf2af28f7aa4dabdcc3e1a7581bae19926403ae",
+    "sitemap.xml": "5a26af10ed4a2356b6e47b4169e25c3e73d8d03fb2841a40f95da386f307adba",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "e1a325e44e8e4af7233b118beeb79c1beec079dc65fba2b8554a3d34258f9a24",
+    "robots.txt": "a4a608405fad35a9f05c5d00390b8bda10e7a1f8ab55b3b8b981318ca496c9ad",
+    "07826e3e2004344c7e79f8ccba2a6325.txt": "a638e90f5b519a6bae2370e15c3ac55f5a4b39af8838e33e83803c7ff204e76c"
+  },
+  "revision": "f9045b8e9ecd13f4389181fb69f53800c81f4d386ff62abd81cfcd54d9d0fac0"
+}
